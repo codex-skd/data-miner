@@ -1,0 +1,9 @@
+{
+  "dataminer.command.dump.started": "Дамп запущен в фоновом режиме. Проверьте журналы.",
+  "dataminer.command.mods.analyze.started": "Анализ модов запущен. Проверьте startup/mod_analysis.json.",
+  "dataminer.command.perf.started": "Монитор производительности запущен.",
+  "dataminer.command.events.started": "Трассировщик событий запущен.",
+  "dataminer.command.latency.started": "Трассировщик задержек запущен.",
+  "dataminer.command.stopping": "Остановка. Отчёт будет создан в фоновом режиме.",
+  "dataminer.command.latency.not_running": "Трассировщик задержек не запущен. Сначала используйте /data_miner latency start."
+}

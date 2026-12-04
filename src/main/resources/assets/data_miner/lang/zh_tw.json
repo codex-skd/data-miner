@@ -1,0 +1,9 @@
+{
+  "dataminer.command.dump.started": "已在背景開始傾印。請查看記錄檔。",
+  "dataminer.command.mods.analyze.started": "已開始模組分析。請查看 startup/mod_analysis.json。",
+  "dataminer.command.perf.started": "效能監視器已啟動。",
+  "dataminer.command.events.started": "事件追蹤器已啟動。",
+  "dataminer.command.latency.started": "延遲追蹤器已啟動。",
+  "dataminer.command.stopping": "正在停止。報告將在背景產生。",
+  "dataminer.command.latency.not_running": "延遲追蹤器未執行。請先使用 /data_miner latency start。"
+}

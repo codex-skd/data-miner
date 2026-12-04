@@ -1,0 +1,9 @@
+{
+  "dataminer.command.dump.started": "Dump started in background. Check logs.",
+  "dataminer.command.mods.analyze.started": "Mod analysis started. Check startup/mod_analysis.json.",
+  "dataminer.command.perf.started": "Performance monitor started.",
+  "dataminer.command.events.started": "Event tracer started.",
+  "dataminer.command.latency.started": "Latency tracer started.",
+  "dataminer.command.stopping": "Stopping. Report in background.",
+  "dataminer.command.latency.not_running": "Latency tracer is not running. Use /data_miner latency start first."
+}
