@@ -1,0 +1,9 @@
+{
+  "dataminer.command.dump.started": "バックグラウンドでダンプを開始しました。ログを確認してください。",
+  "dataminer.command.mods.analyze.started": "MODの解析を開始しました。startup/mod_analysis.json を確認してください。",
+  "dataminer.command.perf.started": "パフォーマンスモニターを開始しました。",
+  "dataminer.command.events.started": "イベントトレーサーを開始しました。",
+  "dataminer.command.latency.started": "レイテンシトレーサーを開始しました。",
+  "dataminer.command.stopping": "停止中です。レポートはバックグラウンドで作成されます。",
+  "dataminer.command.latency.not_running": "レイテンシトレーサーは実行されていません。先に /data_miner latency start を使用してください。"
+}

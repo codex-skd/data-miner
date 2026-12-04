@@ -1,0 +1,9 @@
+{
+  "dataminer.command.dump.started": "已在后台开始转储。请查看日志。",
+  "dataminer.command.mods.analyze.started": "已开始模组分析。请查看 startup/mod_analysis.json。",
+  "dataminer.command.perf.started": "性能监视器已启动。",
+  "dataminer.command.events.started": "事件追踪器已启动。",
+  "dataminer.command.latency.started": "延迟追踪器已启动。",
+  "dataminer.command.stopping": "正在停止。报告将在后台生成。",
+  "dataminer.command.latency.not_running": "延迟追踪器未运行。请先使用 /data_miner latency start。"
+}
