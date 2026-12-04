@@ -1,0 +1,9 @@
+{
+  "dataminer.command.dump.started": "Despejo iniciado em segundo plano. Verifique os logs.",
+  "dataminer.command.mods.analyze.started": "Análise de mods iniciada. Verifique startup/mod_analysis.json.",
+  "dataminer.command.perf.started": "Monitor de desempenho iniciado.",
+  "dataminer.command.events.started": "Rastreador de eventos iniciado.",
+  "dataminer.command.latency.started": "Rastreador de latência iniciado.",
+  "dataminer.command.stopping": "Parando. O relatório será gerado em segundo plano.",
+  "dataminer.command.latency.not_running": "O rastreador de latência não está em execução. Use /data_miner latency start primeiro."
+}

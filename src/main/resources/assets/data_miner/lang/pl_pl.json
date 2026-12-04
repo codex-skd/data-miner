@@ -1,0 +1,9 @@
+{
+  "dataminer.command.dump.started": "Zrzut uruchomiony w tle. Sprawdź logi.",
+  "dataminer.command.mods.analyze.started": "Analiza modów uruchomiona. Sprawdź startup/mod_analysis.json.",
+  "dataminer.command.perf.started": "Monitor wydajności uruchomiony.",
+  "dataminer.command.events.started": "Śledzenie zdarzeń uruchomione.",
+  "dataminer.command.latency.started": "Śledzenie opóźnień uruchomione.",
+  "dataminer.command.stopping": "Zatrzymywanie. Raport powstanie w tle.",
+  "dataminer.command.latency.not_running": "Śledzenie opóźnień nie jest uruchomione. Najpierw użyj /data_miner latency start."
+}
